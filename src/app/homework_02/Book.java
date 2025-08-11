@@ -25,7 +25,7 @@ public class Book {
         this.genre = genre;
     }
 
-    public void write() {
+    public void read() {
         genre.write();
         author.write();
     }

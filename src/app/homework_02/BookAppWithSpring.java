@@ -12,6 +12,6 @@ public class BookAppWithSpring {
 
         Book book = context.getBean(Book.class);
 
-        book.write();
+        book.read();
     }
 }

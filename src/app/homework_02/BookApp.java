@@ -12,6 +12,6 @@ public class BookApp {
         book.setGenre(genre);
         book.setAuthor(author);
 
-        book.write();
+        book.read();
     }
 }
